@@ -6,6 +6,9 @@ The _qvd4js_ library provides a simple API for reading/writing Qlik View Data (Q
 this library, it is possible to parse the binary QVD file format and convert it to a JavaScript object
 structure and vica versa. The library is written to be used in a Node.js environment exclusively.
 
+> [!WARNING]
+> qvd4js is not maintained any longer. For new projects, we recommend [qvdrs](https://github.com/bintocher/qvdrs).
+
 ---
 
 - [Install](#install)
